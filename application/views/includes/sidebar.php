@@ -32,7 +32,7 @@
             <li class="menu-item <?= ($this->uri->segment(1) == 'dashboard') ? 'active' : '' ?>">
 
               <a href="<?=base_url('dashboard')?>" class="menu-link" >
-                <i class="menu-icon fa fa-home"></i>
+                <i class="menu-icon fa-solid fa-house"></i>
                 <div data-i18n="Analytics">Dashboard</div>
               </a>
             </li>
@@ -45,7 +45,7 @@
 
 
               <a href="<?=base_url('Contactus/index')?>" class="menu-link" >
-                <i class="menu-icon fa fa-file"></i>
+                <i class="menu-icon fa-solid fa-envelope"></i>
                 <div data-i18n="Analytics"> Manage Contactus</div>
               </a>
             </li>
@@ -55,7 +55,7 @@
 
 
               <a href="<?=base_url('Consult/index')?>" class="menu-link" >
-                <i class="menu-icon fa fa-solid fa-folder"></i>
+                <i class="menu-icon fa-solid fa-comments"></i>
                 <div data-i18n="Analytics"> Manage Consult</div>
               </a>
             </li>
@@ -63,14 +63,14 @@
             <!-- Blog -->
             <li class="menu-item <?= ($this->uri->segment(1) == 'Blog' && $this->uri->segment(2) == 'index') ? 'active' : '' ?>">
               <a href="<?=base_url('Blog/index')?>" class="menu-link" >
-                <i class="menu-icon fa fa-box"></i>
+                <i class="menu-icon fa-solid fa-file-circle-plus"></i>
                 <div data-i18n="Analytics"> Create Blog</div>
               </a>
             </li>
 
             <li class="menu-item <?= ($this->uri->segment(1) == 'Blog' && $this->uri->segment(2) == 'manage') ? 'active' : '' ?>">
               <a href="<?=base_url('Blog/manage')?>" class="menu-link" >
-                <i class="menu-icon fa fa-list"></i>
+                <i class="menu-icon fa-solid fa-newspaper"></i>
                 <div data-i18n="Analytics"> Manage Blog</div>
               </a>
             </li>
@@ -78,18 +78,64 @@
              <!-- Image Gallery -->
             <li class="menu-item <?= ($this->uri->segment(1) == 'Gallery' && $this->uri->segment(2) == 'index') ? 'active' : '' ?>">
               <a href="<?=base_url('Gallery/index')?>" class="menu-link" >
-                <i class="menu-icon fa fa-image"></i>
+                <i class="menu-icon fa-solid fa-image"></i>
                 <div data-i18n="Analytics"> Create Image</div>
               </a>
             </li>
 
             <li class="menu-item <?= ($this->uri->segment(1) == 'Gallery' && $this->uri->segment(2) == 'manage') ? 'active' : '' ?>">
               <a href="<?=base_url('Gallery/manage')?>" class="menu-link" >
-                <i class="menu-icon fa fa-images"></i>
+                <i class="menu-icon fa-solid fa-images"></i>
                 <div data-i18n="Analytics"> Manage Image</div>
               </a>
             </li>
 
+             <li class="menu-item <?= ($this->uri->segment(1) == 'Ongoingproject' && $this->uri->segment(2) == 'index') ? 'active' : '' ?>">
+              <a href="<?=base_url('Ongoingproject/index')?>" class="menu-link" >
+                <i class="menu-icon fa-solid fa-file-image"></i>
+                <div data-i18n="Analytics"> Website Image</div>
+              </a>
+            </li>
+            
+
+             <li class="menu-item <?= ($this->uri->segment(1) == 'Ongoingproject' && $this->uri->segment(2) == 'manage') ? 'active' : '' ?>">
+              <a href="<?=base_url('Ongoingproject/manage')?>" class="menu-link" >
+                <i class="menu-icon fa-solid fa-photo-film"></i>
+                <div data-i18n="Analytics"> Manage Website image</div>
+              </a>
+            </li>
+
+            <li class="menu-item <?= ($this->uri->segment(1) == 'Ongoingproject' && $this->uri->segment(2) == 'imageblog') ? 'active' : '' ?>">
+              <a href="<?=base_url('Ongoingproject/imageblog')?>" class="menu-link" >
+                <i class="menu-icon fa-solid fa-helmet-safety"></i>
+                <div data-i18n="Analytics"> Ongoing Image Blog</div>
+              </a>
+            </li>
+
+            <li class="menu-item <?= ($this->uri->segment(1) == 'Ongoingproject' && $this->uri->segment(2) == 'manage_mapping') ? 'active' : '' ?>">
+              <a href="<?=base_url('Ongoingproject/manage_mapping')?>" class="menu-link" >
+                <i class="menu-icon fa-solid fa-list-check"></i>
+                <div data-i18n="Analytics"> Manage Ongoing Mapping</div>
+              </a>
+            </li>
+
+
+              <li class="menu-item <?= ($this->uri->segment(1) == 'Category' && $this->uri->segment(2) == 'index') ? 'active' : '' ?>">
+              <a href="<?=base_url('Category/index')?>" class="menu-link" >
+                <i class="menu-icon fa-solid fa-folder-plus"></i>
+                <div data-i18n="Analytics"> Add Category</div>
+              </a>
+            </li>
+
+             <li class="menu-item <?= ($this->uri->segment(1) == 'Category' && $this->uri->segment(2) == 'manage') ? 'active' : '' ?>">
+              <a href="<?=base_url('Category/manage')?>" class="menu-link" >
+                <i class="menu-icon fa-solid fa-folder-tree"></i>
+                <div data-i18n="Analytics">Manage Category</div>
+              </a>
+            </li>
+            
+
+            
                        
             
               
