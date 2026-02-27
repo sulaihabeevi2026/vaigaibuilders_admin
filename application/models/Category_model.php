@@ -43,7 +43,7 @@ class Category_model extends CI_Model {
         
         
     }
-    return $this->db->count_all_results('Category_table');
+    return $this->db->count_all_results('category_table');
 }
 
 public function get_filtered_records($search = '', $limit = 6, $offset = 0)
@@ -58,7 +58,7 @@ public function get_filtered_records($search = '', $limit = 6, $offset = 0)
     }
     $this->db->order_by('id', 'DESC');
     $this->db->limit($limit, $offset);
-    return $this->db->get('Category_table')->result();
+    return $this->db->get('category_table')->result();
 }
 
 }
