@@ -35,7 +35,7 @@
                           <!---session msg for adding staff-->
 
                       
-             <form  method="post" action="<?php echo site_url('Blog/save'); ?>"  enctype="multipart/form-data">
+            <form  method="post" action="<?php echo site_url('Blog/save'); ?>"  enctype="multipart/form-data">
                
            
           
@@ -74,6 +74,15 @@
               <textarea name="blog_editor" id="blog_editor" class="form-control" style="width: 100%; padding: 8px;"></textarea>
             </div>
 
+                      
+                       
+
+                        
+                       
+                        
+      
+
+ 
                          
                         <div class="row justify-content-start">
                           <div class="col-sm-10">
@@ -89,8 +98,8 @@
 
 
                 <!----modal--->
-<!--  Success Modal for Units -->
- <?php if ($this->session->flashdata('success')): ?>
+<!-- ✅ Success Modal for Units -->
+<?php if ($this->session->flashdata('success')): ?>
   <div class="modal fade" id="SuccessModal" tabindex="-1" aria-labelledby="SuccessModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-sm modal-dialog-centered">
       <div class="modal-content">
@@ -115,7 +124,7 @@
 
       </div>
     </div>
-</div>
+  </div>
 
   <!--  Script to show the modal when page loads -->
   <script>
@@ -130,6 +139,8 @@
 <script>
     CKEDITOR.replace('blog_editor');
 </script>
+
+
         
 
             <!-- / Content -->

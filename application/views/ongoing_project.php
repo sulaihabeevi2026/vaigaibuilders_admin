@@ -21,7 +21,7 @@
                             </div>
                         <?php endif; ?>
 
-                        <form method="post" action="<?php echo site_url('Ongoingproject/save'); ?>" enctype="multipart/form-data">
+                        <form method="post" action="<?php echo site_url('Ongoingproject/save'); ?>" enctype="multipart/form-data" multiple>
                             
                             <div class="form-group mb-3">
                                 <label class="form-label" for="gallery_image"><b>Choose Image:</b></label>

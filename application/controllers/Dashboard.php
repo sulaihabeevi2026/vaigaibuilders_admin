@@ -17,7 +17,7 @@ class Dashboard extends MY_Controller {
 
         
         // Loadng dashboard view
-        $this->load->view('Dashboard');
+        $this->load->view('dashboard');
     }
 
 }

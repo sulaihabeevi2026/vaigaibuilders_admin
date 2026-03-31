@@ -16,7 +16,7 @@ class MY_Controller extends CI_Controller {
         // Auth check
         if (!$this->session->userdata('logged_in')) {
             // Redirect to login page if session is not set
-            redirect('auth'); // Adjust the path as needed
+            redirect('auth/login'); // Adjust the path as needed
         }
     }
 }

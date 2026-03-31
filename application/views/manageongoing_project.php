@@ -8,7 +8,7 @@
         <div class="card">
             <h5 class="card-header d-flex justify-content-between align-items-center">
                 Image List
-                <a href="<?= base_url('Ongoingroject/index') ?>" class="btn btn-primary btn-sm">
+                <a href="<?= base_url('Ongoingproject/index') ?>" class="btn btn-primary btn-sm">
                     <i class="bx bx-plus me-1"></i>Add New Image
                 </a>
             </h5>
@@ -61,7 +61,7 @@
                                         </button>
 
                                         <!-- Delete Button -->
-                                        <a href="<?= site_url('Gallery/delete/'.$image['id']) ?>"
+                                        <a href="<?= site_url('Ongoingproject/delete/'.$image['id']) ?>"
                                             class="btn btn-danger btn-sm"
                                             onclick="return confirm('Are you sure you want to delete this image?');"
                                             title="Delete">
@@ -78,7 +78,7 @@
                                                 <h5 class="modal-title" id="editModalLabel<?= $image['id'] ?>">Replace Image</h5>
                                                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                                             </div>
-                                            <form method="post" action="<?= site_url('Gallery/update/'.$image['id']) ?>" enctype="multipart/form-data">
+                                            <form method="post" action="<?= site_url('Ongoingproject/update/'.$image['id']) ?>" enctype="multipart/form-data">
                                                 <div class="modal-body">
                                                     <div class="text-center mb-3">
                                                         <img src="<?= $image['image_path'] ?>" alt="Current Image" class="img-thumbnail" style="max-height:180px; object-fit:cover;">
